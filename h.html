@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <title>College Student Registration Form</title>
+        </head>
+        <body>
+            <form>
+                Name:<input type="text" name="huname" id="huname"> <br>
+                Password:<input type="password" name="hpwd" id="hpwd"> <br>
+                Email:<input type="text" name="hemail" id="hemail"> <br>
+                Mobile:<input type="number" name="hmobile" id="hmobile"> <br>
+                Gender:<input type="radio" name="hgender" value="male">Male &nbsp;&nbsp;&nbsp;&nbsp
+                <input type="radio" name="hgender" value="female"checked> Female <br>
+                Date of birth:<input type="date" name="hdob"> <br>
+                Application for course:<select name="hCourse appliying for">
+                    <option value="Dip">Diploma</option>
+                    <option value="UG">UnderGraduate</option>
+                    <option value="Int">Integrated</option>
+                </select> <br>
+                Address:<textarea name="hdes" rows="5" cols="30">
+                    </textarea> <br>
+                Campus city: <select name="hcity">
+                    <option value="1">Vellore</option>
+                    <option value="2"> Hyderabad</option>
+                    <option value="3"> Mumbai</option>
+                </select> <br>
+                Aggregate subjects:<select name="hcourse" multiple>
+                    <option value="Maths">Maths</option>
+                    <option value="Physics">Physics</option>
+                    <option value="Chemistry">Chemistry</option>
+                    <option value="Biology">Biology</option>
+                </select> <br>
+                Profile picture: <input type="button" value="CLICK HERE" onclick="display()"> <br>
+                Facilities required:<select name="hfacility">
+                    <option value="fac1">Hostel</option>
+                    <option value="fac2"> College Bus</option>
+                    <option value="fac3"> only food</option>
+                    </select> <br>
+                Conformation: <input type="checkbox" name="hconform" value="hconform"> I confirm that all the above details are correct <br> 
+                <input type="button" value="Register" onclick="display()">&nbsp;&nbsp;&nbsp;&nbsp
+                <input type="button" value="Reset" onclick="display()"> <br>
+            </form>
+        </body>
+        </html>

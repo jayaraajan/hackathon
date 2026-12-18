@@ -1,0 +1,166 @@
+<center>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hackathon Registration Form</title>
+    <style>
+        body {
+          background-image: url("images (1).jpg");
+          background-size: cover;         
+          background-repeat: no-repeat;  
+          background-position: center;   
+          background-attachment: fixed; 
+          color:aliceblue; 
+          border-style:dashed;
+          border-color:black;
+          border:10px;
+
+        }
+        body{
+                color:white;
+                -webkit-text-stroke: 4px black;
+                paint-order:stroke fill;
+            }
+            
+        
+    
+      </style>
+</head>
+<body>
+
+    <h2>Hackathon 2026 Registration</h2>
+
+    <!-- Main Form Tag -->
+    <form action="/submit-registration" method="POST" enctype="multipart/form-data">
+
+        <!-- Fieldset & Legend to group personal info -->
+        
+            <legend>Participant Details</legend>
+
+            <!-- Text Input -->
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="John Doe" required><br><br>
+
+            <!-- Email Input -->
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required><br><br>
+
+            <!-- Password Input -->
+            <label for="password">Create Portal Password:</label>
+            <input type="password" id="password" name="password" required><br><br>
+
+            <!-- Telephone Input -->
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210"><br><br>
+
+            <!-- Date & Time Inputs -->
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob"><br><br>
+
+            <label for="arrival">Expected Arrival Date & Time:</label>
+            <input type="datetime-local" id="arrival" name="arrival"><br><br>
+
+            <!-- URL Input -->
+            <label for="github">GitHub/Portfolio URL:</label>
+            <input type="url" id="github" name="github" placeholder="https://github.com"><br><br>
+
+            <!-- Number Input -->
+            <label for="experience">Years of Coding Experience:</label>
+            <input type="number" id="experience" name="experience" min="0" max="20" value="1"><br><br>
+
+            <!-- Range Slider & Output Tag -->
+            <label for="skill">Confidence Level (1-10):</label>
+            <input type="range" id="skill" name="skill" min="1" max="10" value="5" oninput="skillOutput.value = skill.value">
+            <output name="skillOutput" id="skillOutput">5</output><br><br>
+
+            <!-- Color Picker -->
+            <label for="badgecolor">Preferred Team Badge Color:</label>
+            <input type="color" id="badgecolor" name="badgecolor" value="#00ffcc"><br><br>
+
+            <!-- Hidden Input (Used for tracking/backend data) -->
+            <input type="hidden" name="event_code" value="HACK2026">
+        
+
+        <br>
+
+        <!-- Fieldset for Event & Team Preferences -->
+        
+            <legend>Team & Track Preferences</legend>
+
+            <!-- Radio Buttons (Select One) -->
+            <p>Participation Type:</p>
+            <input type="radio" id="solo" name="part_type" value="solo">
+            <label for="solo">Solo</label>
+            <input type="radio" id="team" name="part_type" value="team" checked>
+            <label for="team">Team (2-4 members)</label><br><br>
+
+            <!-- Checkboxes (Select Multiple) -->
+            <p>Skills (Select all that apply):</p>
+            <input type="checkbox" id="frontend" name="skills" value="frontend">
+            <label for="frontend">Frontend</label>
+            <input type="checkbox" id="backend" name="skills" value="backend">
+            <label for="backend">Backend</label>
+            <input type="checkbox" id="ai" name="skills" value="ai">
+            <label for="ai">AI / ML</label>
+            <input type="checkbox" id="design" name="skills" value="design">
+            <label for="design">UI/UX Design</label><br><br>
+
+            <!-- Select, Optgroup & Option Tags (Dropdown) -->
+            <label for="track">Choose Hackathon Track:</label>
+            <select id="track" name="track">
+                <optgroup label="Software">
+                    <option value="web3">Web3 & Blockchain</option>
+                    <option value="genai">Generative AI</option>
+                    <option value="fintech">FinTech</option>
+                </optgroup>
+                <optgroup label="Hardware">
+                    <option value="iot">IoT & Smart Devices</option>
+                    <option value="robotics">Robotics</option>
+                </optgroup>
+            </select><br><br>
+
+            <!-- Datalist Tag (Autocomplete Input) -->
+            <label for="college">College / Organization:</label>
+            <input list="colleges" id="college" name="college" placeholder="Type or select...">
+            <datalist id="colleges">
+                <option value="VIT Vellore">
+                <option value="IIT Madras">
+                <option value="Anna University">
+                <option value="SRM University">
+                <option value="Other">
+            </datalist><br><br>
+
+            <!-- Search Input -->
+            <label for="teammate">Find Existing Team (Search by Team Name):</label>
+            <input type="search" id="teammate" name="teammate" placeholder="Search teams..."><br><br>
+
+            <!-- File Upload Input -->
+            <label for="resume">Upload Resume / Project Pitch (PDF):</label>
+            <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx"><br><br>
+
+            <!-- Textarea Tag (Multi-line text) -->
+            <label for="idea">Briefly describe your project idea:</label><br>
+            <textarea id="idea" name="idea" rows="4" cols="40" placeholder="Write your idea here..."></textarea><br><br>
+
+            <!-- Progress & Meter Tags (Visual indicators) -->
+            <label>Registration Spots Filled:</label>
+            <progress value="85" max="100">85%</progress><br><br>
+
+            <label>Server Load:</label>
+            <meter value="0.3">30%</meter>
+        
+
+        <br>
+
+        <!-- Form Buttons -->
+        <button type="submit">Register Now</button>
+        <input type="reset" value="Clear Form">
+        <button type="button" onclick="alert('Need help? Email help@hackathon.com')">Help</button>
+
+    </form>
+    <a href="file:///C:/Users/batch1/Desktop/html/rules.html">click here for rules and skills required</a>
+
+</body>
+</html>
+</center>
